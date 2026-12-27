@@ -1,0 +1,19 @@
+{
+  "name": "inboxshield-dns",
+  "version": "1.0.0",
+  "description": "InboxShield DNS by Mawlii Digital audits a domain's public email authentication records, including MX, SPF, DKIM, DMARC, MTA-STS, and BIMI, and suggests DNS fixes for the detected mail provider.",
+  "author": {
+    "name": "J.A. Miller / Mawlii Digital",
+    "email": "contact@mawlii.com",
+    "url": "https://github.com/JAMiller-Mawlii"
+  },
+  "homepage": "https://inboxshield.mawlii.com/",
+  "repository": "https://github.com/JAMiller-Mawlii/inboxshield-dns-plugin",
+  "license": "MIT",
+  "keywords": [
+    "inboxshield",
+    "inboxshield-dns",
+    "inboxshield dns"
+  ],
+  "logo": "assets/logo.svg"
+}
